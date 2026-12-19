@@ -4,4 +4,4 @@ requests-oauthlib==2.0.0
 streamlink==8.6.3
 twitchAPI==4.5.0
 aiohttp==3.14.5
-urllib3==2.8.0
+urllib3==2.8.1
